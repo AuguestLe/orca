@@ -1,0 +1,23 @@
+{
+  "snapshot_id": "SNAP_20261217_144819_993_cbf7",
+  "timestamp": 1797490099994,
+  "session_id": "5b390ef4-2500-42e2-a8d5-f5934298558a",
+  "project_path": "/Users/tal/Desktop/project/orca",
+  "trigger": "session_end",
+  "compaction_cycle": 0,
+  "files_changed": [
+    {
+      "path": ".bookmark/bookmark.context.md",
+      "operations": [
+        "write"
+      ],
+      "lines_changed": 0
+    }
+  ],
+  "tools_summary": {
+    "Shell": 4,
+    "Glob": 2,
+    "Read": 2,
+    "Write": 1
+  }
+}
